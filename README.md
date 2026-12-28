@@ -8,3 +8,4 @@
 7. Product Of Array Except Self(2 pass preffix/suffix)
 8. Valid Sudoku
 9. Longest Consecutive Sequence
+10. Valid Palindrome
