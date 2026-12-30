@@ -10,3 +10,4 @@
 9. Longest Consecutive Sequence
 10. Valid Palindrome
 11. Two Sum II Array is Sorted
+12. 3Sum
